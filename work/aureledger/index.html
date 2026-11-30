@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aureledger — Exhibition 04 · sankalpvoid</title>
-<meta name="description" content="Aureledger reads your money from the bank, card and SIP alerts already in your inbox. Scrub through its wallet-to-graph introduction, and see the accounting rules behind the numbers.">
+<meta name="description" content="A personal finance workspace that turns email alerts into a reconciled ledger and a clear briefing. See how it treats balances, spending, card dues and investments.">
 <link rel="canonical" href="https://sankalpvoid-folio.vercel.app/work/aureledger/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="sankalpvoid">
-<meta property="og:title" content="Aureledger — your money, read from your own mail">
+<meta property="og:title" content="Aureledger — a personal finance briefing from your ledger">
 <meta property="og:description" content="A leather wallet opens, a note becomes lines, and the lines become a graph. Example data, honest about what it knows.">
 <meta property="og:url" content="https://sankalpvoid-folio.vercel.app/work/aureledger/">
 <meta property="og:image" content="https://sankalpvoid-folio.vercel.app/assets/img/og-aureledger.jpg">
@@ -56,10 +56,10 @@
     <div class="sc-copy" data-copy="al">
       <span class="eyebrow mono">Product · personal finance</span>
       <h1 id="t" class="t">Aure<i>ledger</i></h1>
-      <p class="premise">Your money, read from your own mail.</p>
-      <p class="lede">A private ledger that assembles itself from the bank, card and SIP alerts already in Gmail.</p>
+      <p class="premise">A personal finance briefing, assembled from your ledger.</p>
+      <p class="lede">A personal finance workspace that turns supported email alerts into a reconciled ledger.</p>
       <div class="actions"><a class="btn btn--solid" href="#story">Read the story <span aria-hidden="true">↓</span></a></div>
-      <p class="status mono">Working prototype · example data</p>
+      <p class="status mono">Deployed demo · synthetic data; Gmail import unverified</p>
     </div>
     <div class="hero-ctl">
       <label for="note-split" class="mono">Paper <span aria-hidden="true">⟷</span> Lines</label>
@@ -75,7 +75,7 @@
         <div class="pn-txt" style="width:min(42rem,48vw)">
           <span class="pn-k mono">The idea</span>
           <h2 class="pn-big pn-big--s" id="a0">A wallet opens. A note becomes <em>lines.</em> The lines become a month.</h2>
-          <p class="pn-p" style="margin-top:20px">Aureledger is a private ledger that assembles itself from the bank, card and SIP alerts already in Gmail. Its public introduction tells the whole idea as one scroll. Scrub through it here.</p>
+          <p class="pn-p" style="margin-top:20px">Aureledger turns supported email alerts into a personal finance ledger, then explains the resulting picture in a scroll-driven briefing. The public experience and demo use synthetic records; the signed-in workspace is designed to use the account’s own ledger. Scrub through this staged introduction here.</p>
         </div>
       </section>
 
@@ -110,9 +110,9 @@
       <section class="hs__p sn-end" id="c-next" data-title="Status and next" aria-labelledby="a4">
         <div class="sn-end__in">
           <span class="pn-k mono">Where it stands</span>
-          <h2 class="pn-h" id="a4">A working prototype, with example data.</h2>
-          <p class="pn-p">The introduction and a synthetic demo are public; the private workspace sits behind Google sign-in with per-user row-level security on Postgres. At the last release report (26 Oct): 170 tests, identical frames scrolling the intro forward and in reverse, and static versions for reduced motion, WebGL off and JavaScript off.</p>
-          <p class="pn-note">Not tested, per that report: a real GPU, Safari, Firefox, physical phones, screen readers and Google sign-in with Gmail sync end to end. The intro is built with Three.js and this page shows captures, not the live scene. The source is private; every figure is example data.</p>
+          <h2 class="pn-h" id="a4">A deployed product with a synthetic public demo.</h2>
+          <p class="pn-p">The public introduction and demo use synthetic data. The private workspace is designed for account-specific records, with row-level security, data export and deletion, and four views: Overview, Spending, Wealth and Cards. Its personal briefing uses one account-scoped snapshot and labels balances as last reported rather than live.</p>
+          <p class="pn-note">The deployed app and synthetic demo are available. Gmail parsing and sync have been exercised with fixtures and a simulated API; sign-in and import against a real Gmail account have not been verified. This page shows captured frames from a staged introduction, not a live account or live data.</p>
           <div class="sn-end__act"><a class="btn btn--solid" href="https://aureledger.vercel.app/" target="_blank" rel="noreferrer">View live experience <span class="arr" aria-hidden="true">↗</span></a><a class="tlink" href="https://aureledger.vercel.app/demo" target="_blank" rel="noreferrer">Try the demo ↗</a></div>
         </div>
         <a class="sn-end__next" data-next-end href="/work/kaal/" style="--art:url(/assets/img/idx/kaal.jpg)"><span class="mono">Next project</span><b>Kaal</b><i aria-hidden="true">→</i></a>
